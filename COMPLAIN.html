@@ -1,0 +1,270 @@
+<doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport"content= "width=device,
+	intial-scale=1">
+
+<title>Complaint</title>
+
+<style>
+	body{
+		background-color: #e0ffff;
+	}
+	.navbar {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		background-color: #00008B ;
+		padding: 10px 10px;
+	}
+	.logo img{
+		width: 250px;
+		height: auto;
+	}
+	.nav-menu {
+		display: flex;
+		gap: 50px;
+		list-style: none;
+	}
+	.nav-menu a{
+		text-decoration: none;
+		color: white;
+		font-weight: bolder;
+	}
+	.nav-menu a:hover {
+		color: dodgerblue;
+	}
+	h1{
+		text-align: center;
+	}
+	body {
+		font-family: Times new roman, sans-serif;
+		background-color: #e0ffff;
+		margin: 0;
+		padding: 0px;
+		display: flex;
+		flex-direction: column;
+	}
+	main {
+		flex: 1;
+	}
+	.container {
+		background-color: #FFF8DC;
+		max-width: 550px;
+		margin: 20px auto;
+		padding: 30px;
+		border-radius: 12px;
+		box-shadow: 0 4px 15px rgb(0, 0, 0 / 0.1);
+	}
+	h2{
+		text-align: center;
+		color: black;
+		margin-bottom: 10px;
+	}
+	.description{
+		text-align: center;
+		color: #666;
+		font-size: 14px;
+		margin-bottom: 25px;
+	}
+	label{
+		font-weight: bold;
+		color: #333;
+		display:block;
+		margin-top: 15px;
+		margin-bottom: 8px;
+	}
+		Input [type = "text"]
+		Input [type = "email"]
+		Input [type = "date"]
+		Select, 
+		textarea{
+			width: 100%;
+			padding: 12px;
+			border: 1px solid #ccc;
+			border-radius: 6px;
+			box-sizing: border-box;
+			font-size: 14px;
+		}
+	textarea{
+		resize: vertical;
+	}
+		Input [type="radio"]
+		Input [type= "Checkbox"]{
+			margin-right: 8px;
+			accent-color: #256eb;
+		}
+	.option {
+		margin-top: 8px;
+		line-height: 2;
+	}
+	.option label {
+		display: inline;
+		font-weight: normal;
+		margin-right: 12px;
+	}
+	input:focus,
+	select:focus,
+	textarea:focus{
+		outline: none;
+		border-color: #2563eb;
+		box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+	}
+	button {
+		padding: 12px 20px;
+	}
+	.footer-bottom {
+  	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  	text-align: center;
+  	padding: 16px 20px;
+  	font-size: 0.85rem;
+  	background-color: #00008B ;
+  	margin: 0px;
+	}
+	.footer-bottom p {
+  	margin: 0;
+  	color: white;
+	}
+
+</style>
+<link rel="stylesheet" href="responsiveness.css">
+
+<body>
+	<head>
+	<nav class="navbar">
+		<div class= "logo">
+			<img src="C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\logo ppd v4.png" alt="Pejabat Pendidikan Daerah"> </div>
+
+		<ul class="nav-menu">
+			<li><a href= "C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\index.html" > Home </a> </li>
+			<li><a href= "C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\ABOUT.html" > About </a> </li>
+			<li><a href= "C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\DETAILS.html" > Details </a> </li>
+			<li><a href= "C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\SECTOR.html" > Sector </a> </li>
+			<li><a href= "C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\COMPLAIN.html" > Complaint </a> </li>
+			<li><a href= "C:\Users\Huawei\OneDrive - Universiti Teknologi MARA\Desktop\IMD318\PPDHT -ass\CONTACT US.html" > Contact Us </a> </li>
+
+		</ul>
+	</nav>
+</head>
+</body>
+<body>
+
+	<main>
+
+	<div class="container">
+		<h2> CUSTOMER COMPLAINT FORM </h2>
+
+		<p class="description">
+		We value your feed. Plese complete this form to sumbit your complain. </p>
+
+	<form action="mailto:2024243496@isiswa.uitm.edu.my" method="post" enctype="text/plain">
+
+		<label> Name: </label>
+		<input type="text" name="name" 
+		placeholder="Enter your full name" required>
+
+		<label> Email Address: </label>
+		<input type="email" name="email" 
+		placeholder="Enter your email" required>
+
+		<label> Phone Number </label>
+		<input type="text" name="phone" 
+		placeholder="Enter your phone number" required>
+
+		<label> Type of Instituition: </label>
+
+		<select name="Instituition" required>
+			<option value=""> --Select Catergory--</option>
+			<option value="Primary School"> Primary School </option>
+			<option value="Secondary School"> Secondary School </option>
+			<option value="Preschool"> Preschool</option>
+			<option value="Form 6 Instituition"> Form 6 Instituition</option>
+		</select>
+
+		<label> Complaint Category: </label>
+
+		<select name="category" required>
+			<option value=""> --Select Catergory--</option>
+			<option value="School Management and Administration"> School Management and Administration </option>
+			<option value="Academic and Teaching"> Academic and Teaching </option>
+			<option value="Facilities and Infrastructure"> Facilities and Infrastructure</option>
+			<option value="Canteen and Food Services"> Canteen and Food Services</option>
+			<option value="Other"> Others </option>
+		</select>
+
+		<label> Date of Incident: </label>
+		<input type="date" name="incident_date">
+
+		<label>Complaint Priority:</label>
+
+		<div class="option">
+			<input type="radio" name="priority"
+			value="low" id="low">
+		<label for="low"> low </label>
+
+		<div class="option">
+			<input type="radio" name="priority"
+			value="medium" id="medium">
+		<label for="medium"> medium </label>
+
+		<div class="option">
+			<input type="radio" name="priority"
+			value="high" id="high">
+		<label for="high"> high </label>
+	</div>
+
+
+	<label> Complain Description: </label>
+	<textarea name="Complaint"
+			rows="5"
+			placeholder="Describe your complain in detail...." required></textarea>
+
+	<label>Expected Resolution:</label>
+
+	<div class="option">
+
+		<input type="checkbox" name="resolution"
+				value="Immediate Action" id="Immediate Action">
+		<label for="Immediate Action"> Immediate Action</label><br>
+
+	
+		<input type="checkbox" name="resolution"
+				value="Investigation and Clarification" id="Investigation and Clarification">
+		<label for="Investigation and Clarification"> Investigation and Clarification</label><br>
+
+		<input type="checkbox" name="resolution"
+				value="Facility Repair or Maintenance" id="Facility Repair or Maintenance">
+		<label for="Facility Repair or Maintenance"> Facility Repair or Maintenance</label><br>
+
+		<input type="checkbox" name="resolution"
+				value="Policy or Procedure Review" id="Policy or Procedure Review">
+		<label for="Policy or Procedure Review"> Policy or Procedure Review</label><br>
+
+	</div>
+
+	<label> Additional Comments:</label>
+		<textarea name="Comments"
+		rows="3"
+		placeholder="Any additonal information"></textarea>
+
+	<button type="submit">
+		Submit Complaint
+	</button>
+
+	<button type="reset">
+		Clear Form
+	</button>
+
+	</form>
+</div>
+</main>
+
+
+<footer class="footer-bottom">
+    <p>&copy; <span id="year">2026</span> Pejabat Pendidikan Daerah Hulu Terengganu. All rights reserved.</p>
+</footer>
+</p>
+
+</body>
+</html>
